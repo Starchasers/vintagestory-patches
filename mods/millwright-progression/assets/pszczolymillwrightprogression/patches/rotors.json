@@ -1,0 +1,71 @@
+[
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/0/ingredients/R/code",
+    "value": "game:windmillrotor-wood-*"
+  },
+
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/1/enabled",
+    "value": false
+  },
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/5/enabled",
+    "value": false
+  },
+
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/2/ingredients/R/code",
+    "value": "millwright:windmillrotor-six-*"
+  },
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/2/ingredients/M/code",
+    "value": "game:metalplate-steel"
+  },
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/6/ingredients/R/code",
+    "value": "millwright:windmillrotor-six-*"
+  },
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/6/ingredients/M/code",
+    "value": "game:metalplate-steel"
+  },
+
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/4/ingredientPattern",
+    "value": "RH_,LCM,ELF"
+  },
+  {
+    "op": "add",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/4/ingredients/R",
+    "value": { "type": "block", "code": "game:windmillrotor-metal-*" }
+  },
+  {
+    "op": "replace",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/8/ingredientPattern",
+    "value": "RH_,LCM,ELF"
+  },
+  {
+    "op": "add",
+    "file": "millwright:recipes/grid/windmillrotor.json",
+    "path": "/8/ingredients/R",
+    "value": { "type": "block", "code": "game:windmillrotor-metal-*" }
+  }
+]

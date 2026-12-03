@@ -10,6 +10,7 @@ Custom gameplay fixes, compatibility patches and handbook improvements for the *
 - **[Kuboczoch: Stopper Return](mods/stopper-return)** — Returns all ACA stopper materials to empty/matching offhands or drops them safely; different stopper types no longer block opening, and stacked bottles retain their nested stopper.
 - **[Kuboczoch: Unified Mushroom Markers](mods/unified-mushroom-markers)** — Combines Auto Map Markers' edible and poisonous mushrooms into one neutral Mushrooms row; removes the poisonous category and suppresses safety-specific names, colors and icons on new pins.
 - **[Firepit Tinder Return](mods/firepit-tinder-return)** — Returns dry grass when dismantling newly built dry-grass firepits, rather than incorrectly returning straw. Straw-built firepits still return straw.
+- **[Pszczoły Millwright Progression](mods/millwright-progression)** — Gates Millwright's reinforced windmill rotors behind the vanilla metal rotor and steel, with a companion config that scales their power to fit between the vanilla rotors and a handbook table comparing all windmills.
 - **[Pszczoły Tea Balance](mods/pszczoly-tea-balance)** — Reduces Floral Tea and Wild Tea satiety and updates their descriptions, without changing healing effects.
 - **[Quiet Rough Seas](https://github.com/Starchasers/vintagestory-quietroughseas)** — Quieter Rough Seas logging, axe-only player hull damage, stronger paddling/sculling, helpful-only boat currents and lightning protection for animals.
 - **[Kuboczoch's Safer Surface](mods/safer-surface)** — Server-only VS 1.22.7 mod limiting new drifter, shiver and bowtorn player detection to 8 blocks on safe seasonal daytime surfaces. Caves, darkness at either endpoint, storms, unstable regions, retaliation and existing pursuit retain vanilla behavior. Wildlife is unchanged. Version 0.1.0 is a test build; see its native gameplay checklist.
@@ -53,4 +54,4 @@ git submodule update --init --recursive -- mods/quiet-rough-seas mods/tutorial-s
 
 ## Credits
 
-Mods and patches by **Kuboczoch**; **Coins** by **Hubert**; **Quiet Rough Seas** by **Hubert and Kuboczoch**. Individual projects retain their existing credits and license notices. Vintage Story and third-party dependencies are not included.
+Mods and patches by **Kuboczoch**; **Coins** and **Pszczoły Millwright Progression** by **Hubert**; **Quiet Rough Seas** by **Hubert and Kuboczoch**. Individual projects retain their existing credits and license notices. Vintage Story and third-party dependencies are not included.

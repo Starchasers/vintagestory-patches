@@ -1,0 +1,8 @@
+{
+  "AllowSailDeconstruction": true,
+  "BrakeResistanceModifier": 2.0,
+  "SailCenteredModifier": 1.25,
+  "SailAngledModifier": 1.25,
+  "SailWideModifier": 1.25,
+  "SailRotationModifier": 1.0
+}
