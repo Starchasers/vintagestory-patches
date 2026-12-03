@@ -5,7 +5,7 @@
   "authors": [
     "Hubert"
   ],
-  "description": "Gates Millwright's reinforced windmill rotors behind real progression: the six-sail rotor is built from the vanilla metal rotor, the eight-sail rotor from the six-sail rotor and a steel plate.",
+  "description": "Gates Millwright's reinforced windmill rotors behind real progression: the six-sail rotor is built from the vanilla metal rotor, the eight-sail rotor from the six-sail rotor and a steel plate. Adds a handbook page comparing all windmills.",
   "version": "1.0.0",
   "dependencies": {
     "game": "1.22.7",
