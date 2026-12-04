@@ -16,10 +16,15 @@ def run(args, log=None):
 run([DOTNET,"build","KuboczochFoodHandbook.csproj","-c","Release","--nologo",f"-p:GamePath={GAME}",f"-p:ACAPath={ACA}"],"compile.txt")
 run([DOTNET,"run","--project","tests/Tests.csproj","-c","Release"],"tdd-green.txt")
 run([DOTNET,"run","--project","tests/Layout/Layout.csproj","-c","Release",f"-p:GamePath={GAME}"],"layout-tdd-green.txt")
+run([DOTNET,"run","--project","tests/Sdk/Sdk.csproj","-c","Release",f"-p:GamePath={GAME}",f"-p:ACAPath={ACA}"],"dev32-sdk-green.txt")
 run([DOTNET,"run","--project","tools/MetadataCheck/MetadataCheck.csproj","-c","Release","--",GAME/"VintagestoryAPI.dll",ACA,ROOT/"bin/Release/net10.0/KuboczochFoodHandbook.dll"],"metadata.txt")
+legacy = os.environ.get("ACA_LEGACY_PATH")
+if legacy:
+    run([DOTNET,"run","--project","tests/Sdk/Sdk.csproj","-c","Release",f"-p:GamePath={GAME}",f"-p:ACAPath={Path(legacy).resolve()}"],"dev29-sdk-green.txt")
+    run([DOTNET,"run","--project","tools/MetadataCheck/MetadataCheck.csproj","-c","Release","--",GAME/"VintagestoryAPI.dll",Path(legacy).resolve(),ROOT/"bin/Release/net10.0/KuboczochFoodHandbook.dll"],"dev29-metadata.txt")
 run([sys.executable,"tools/validate.py"],"static-green.txt")
 run([sys.executable,"tools/package.py"])
-run([sys.executable,"tools/validate.py","dist/KuboczochFoodHandbook-0.3.1.zip","dist/KuboczochFoodHandbook-0.3.1-source.zip"],"archive-validation.txt")
+run([sys.executable,"tools/validate.py","dist/KuboczochFoodHandbook-0.3.2.zip","dist/KuboczochFoodHandbook-0.3.2-source.zip"],"archive-validation.txt")
 # Include the verified archive-check log in source output and refresh checksums.
 run([sys.executable,"tools/package.py"])
-run([sys.executable,"tools/validate.py","dist/KuboczochFoodHandbook-0.3.1.zip","dist/KuboczochFoodHandbook-0.3.1-source.zip"])
+run([sys.executable,"tools/validate.py","dist/KuboczochFoodHandbook-0.3.2.zip","dist/KuboczochFoodHandbook-0.3.2-source.zip"])

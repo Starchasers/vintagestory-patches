@@ -29,7 +29,9 @@ PASS same output independent vanilla crafting relation retained
 PASS unknown EF recipe name retained even for known output
 PASS nonfood hide, oil and wax not blanket classified
 PASS unknown provider cannot acquire food sections
-PASS exact trusted ACA semantic fingerprint accepted
+PASS reviewed exact ACA dev32 composition accepted
+PASS reviewed ACA dev29 support preserved
+PASS altered or noncanonical ACA hash fails closed
 PASS unknown or missing ACA assembly rejected even with unchanged ABI
 PASS unknown-version native IL fails closed
 PASS 330 patch operations distinguished from recipe declarations
@@ -39,4 +41,4 @@ PASS kneading and mixing share authoritative guide
 PASS combined localized parent retains one output grouping with two clear subheadings
 PASS combined routes independently to BOTH verified destinations, never one ambiguous link
 PASS unknown signatures never guess a guide
-41 tests passed; own-code only, no ACA/game assemblies loaded.
+43 tests passed; own-code only, no ACA/game assemblies loaded.

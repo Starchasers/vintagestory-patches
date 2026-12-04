@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="recipes.cs" />
+    <Compile Include="recipes-preservation.cs" />
+    <Compile Include="../src/RecipesRepair.cs" Condition="Exists('../src/RecipesRepair.cs')" />
+    <Reference Include="ACulinaryArtillery"><HintPath>$(CulinaryAssembly)</HintPath></Reference>
+    <Reference Include="VintagestoryAPI"><HintPath>$(GameDir)/VintagestoryAPI.dll</HintPath></Reference>
+    <Reference Include="VintagestoryLib"><HintPath>$(GameDir)/VintagestoryLib.dll</HintPath></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(GameDir)/Lib/Newtonsoft.Json.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

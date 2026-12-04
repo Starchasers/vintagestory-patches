@@ -1,5 +1,5 @@
 PASS trusted game reference OverallVersion = 1.22.7
-PASS exact trusted ACA assembly semantics including helper lambdas
+PASS reviewed dev29/dev32 ACA assembly semantics including helper lambdas
 PASS ACA hook is public static
 PASS ACA helper returns richtext list
 PASS exact ACA hook parameter signature
@@ -20,12 +20,12 @@ PASS exact 12 native collector calls; source-locked ordinals grid1/barrel6, retu
 PASS unambiguous grid/barrel recipe locals for contribution capture
 PASS native output collector ABI: instance void (capi,list,output)
 NATIVE_ABI=Vintagestory.API.Client.ICoreClientAPI,Vintagestory.API.Common.ItemStack[],Vintagestory.API.Common.ActionConsumable`1<System.String>,Vintagestory.API.Common.ItemStack,System.Collections.Generic.List`1<Vintagestory.API.Client.RichTextComponentBase>,System.Single,System.Collections.Generic.List`1<Vintagestory.API.Common.ItemStack>,System.Collections.Generic.List`1<Vintagestory.API.Common.ItemStack>,System.Collections.Generic.List`1<Vintagestory.API.Common.ItemStack>,System.Boolean
-PASS production assembly version 0.3.1.0
+PASS production assembly version 0.3.2.0
 PASS production contains independent section composition hook
 PASS addon contains ModSystem
 PASS no bundled upstream namespaces
 PASS ACA retained as metadata reference not bundled code
 VintagestoryAPI.dll sha256=034283e7e9d98eae45ee63005576fd89badc3c995b531cc4c3fe46f3eb2d3296
-ACulinaryArtillery.dll sha256=8f6cb3c873f39cc2e3b898aa538015370608547b6f4d34a0fbdae51ec255406b
-KuboczochFoodHandbook.dll sha256=ab3dd9b2ceefa0c944bd5769594a83cc53125e3fa47f578f9833020d874d45a0
+ACulinaryArtillery.dll sha256=dfea2335e2f61616974293c7ee03d955366e318c959252f475597ef2b0b9f471
+KuboczochFoodHandbook.dll sha256=4474c8782eecf8f80d090f6222fb3ed3615d2cdb6150ee27306d319666569573
 Metadata checks only; no upstream DLL or game client executed.

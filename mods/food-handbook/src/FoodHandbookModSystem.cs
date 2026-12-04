@@ -26,7 +26,7 @@ public sealed class FoodHandbookModSystem : ModSystem
    var acaAssembly=typeof(ACulinaryArtillery.GetHandbookIngredientForPatch).Assembly;
    var acaHash=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(acaAssembly.Location)));
    if(!NativeProcessPolicy.SupportsAcaAssembly(acaHash))
-       throw new InvalidOperationException("Unknown ACA assembly: ingredient relocation requires the exact reviewed dev.29 binary");
+       throw new InvalidOperationException("Unknown ACA assembly: ingredient relocation requires an exact reviewed dev.29 or dev.32 binary");
    harmony = new Harmony(HarmonyId);
    harmony.Patch(target,
        transpiler: new HarmonyMethod(typeof(SectionCompositionPatch), nameof(SectionCompositionPatch.Transpiler)));

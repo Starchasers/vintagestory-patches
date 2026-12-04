@@ -1,0 +1,13 @@
+<Project>
+<PropertyGroup><BaseIntermediateOutputPath>$(TMPDIR)/pszczoly-lifecycle-obj/</BaseIntermediateOutputPath><MSBuildProjectExtensionsPath>$(TMPDIR)/pszczoly-lifecycle-obj/</MSBuildProjectExtensionsPath></PropertyGroup>
+<Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+<PropertyGroup><ProviderDir Condition="'$(ProviderDir)' == ''">$(MSBuildProjectDirectory)/../followups/lifecycle</ProviderDir><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><EnableDefaultCompileItems>false</EnableDefaultCompileItems><OutputPath>$(TMPDIR)/pszczoly-lifecycle-bin/</OutputPath></PropertyGroup>
+<Target Name="ValidateInputs" BeforeTargets="ResolveReferences"><Error Condition="'$(GameDir)' == '' Or !Exists('$(GameDir)/Lib/0Harmony.dll')" Text="Pass -p:GameDir=/path/to/exact-1.22.7-sdk" /></Target>
+<ItemGroup><Compile Include="lifecycle.cs"/><Compile Include="../src/*.cs"/>
+<Reference Include="Newtonsoft.Json"><HintPath>$(GameDir)/Lib/Newtonsoft.Json.dll</HintPath></Reference>
+<Reference Include="VintagestoryAPI"><HintPath>$(GameDir)/VintagestoryAPI.dll</HintPath></Reference>
+<Reference Include="VintagestoryLib"><HintPath>$(GameDir)/VintagestoryLib.dll</HintPath></Reference>
+<Reference Include="0Harmony"><HintPath>$(GameDir)/Lib/0Harmony.dll</HintPath></Reference>
+<Reference Include="CaveSymphony"><HintPath>$(ProviderDir)/CaveSymphony_1.2.2-CaveSymphony.dll</HintPath></Reference>
+<Reference Include="Commercially"><HintPath>$(ProviderDir)/commercially_0.1.1-Commercially.dll</HintPath></Reference>
+</ItemGroup><Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" /></Project>

@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "pszczoly112compat",
+  "name": "Pszczoly 1.12 Compatibility",
+  "version": "1.0.0",
+  "description": "Reversible pre-registration asset/schema repairs for the exact Pszczoly 1.12.1-pre pack on Vintage Story 1.22.7. No logging filters or world mutation.",
+  "authors": ["Jakub \"Kuboczoch\" Pokorski"],
+  "side": "universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {"game": "1.22.7"}
+}

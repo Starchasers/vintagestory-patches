@@ -28,12 +28,12 @@ PASS all 141 manifest provider classifications unique
 PASS selected provider IDs match manifest food classification
 PASS provider status totals reconciled
 PASS no provider claimed runtime-validated
-PASS safe archive names: KuboczochFoodHandbook-0.3.1.zip
-PASS archive uniqueness and CRC: KuboczochFoodHandbook-0.3.1.zip
+PASS safe archive names: KuboczochFoodHandbook-0.3.2.zip
+PASS archive uniqueness and CRC: KuboczochFoodHandbook-0.3.2.zip
 PASS runtime archive contains only own DLL
 PASS runtime archive DLL equals compiled production artifact
 PASS runtime archive manifest matches source
-PASS safe archive names: KuboczochFoodHandbook-0.3.1-source.zip
-PASS archive uniqueness and CRC: KuboczochFoodHandbook-0.3.1-source.zip
+PASS safe archive names: KuboczochFoodHandbook-0.3.2-source.zip
+PASS archive uniqueness and CRC: KuboczochFoodHandbook-0.3.2-source.zip
 PASS source archive original code, tests, no binaries
 Static contracts passed; GUI layout, Harmony execution, routing and live recipe registries NOT tested.

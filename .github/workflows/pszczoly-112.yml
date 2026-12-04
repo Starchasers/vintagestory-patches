@@ -1,0 +1,62 @@
+name: Pszczoly 1.12 compatibility
+
+on:
+  push:
+    paths:
+      - 'mods/food-handbook/**'
+      - 'mods/quiet-rough-seas/**'
+      - 'mods/pszczoly-112-compat/**'
+      - 'releases/pszczoly-1.12.1-pre/**'
+      - '.github/workflows/pszczoly-112.yml'
+  pull_request:
+    paths:
+      - 'mods/food-handbook/**'
+      - 'mods/quiet-rough-seas/**'
+      - 'mods/pszczoly-112-compat/**'
+      - 'releases/pszczoly-1.12.1-pre/**'
+      - '.github/workflows/pszczoly-112.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sdk-free:
+    name: Policy, packaging and release integrity (no game SDK)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Quiet Rough Seas source
+        run: git submodule update --init mods/quiet-rough-seas
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Food Handbook policy regressions
+        run: dotnet run --project mods/food-handbook/tests/Tests.csproj -c Release
+      - name: Quiet Rough Seas deterministic packaging
+        working-directory: mods/quiet-rough-seas
+        run: python -m unittest discover -s tests -p test_package.py -v
+      - name: Verify published test package checksums
+        working-directory: releases/pszczoly-1.12.1-pre
+        run: sha256sum --check SHA256SUMS
+      - name: Validate install archives and unique mod identities
+        run: |
+          python - <<'PY'
+          import json, pathlib, zipfile
+          root = pathlib.Path('releases/pszczoly-1.12.1-pre')
+          expected = {'kuboczochfoodhandbook', 'quietroughseas', 'pszczoly112compat'}
+          found = set()
+          for path in sorted(root.glob('*.zip')):
+              with zipfile.ZipFile(path) as archive:
+                  assert archive.testzip() is None, path
+                  assert len(archive.namelist()) == len(set(archive.namelist())), path
+                  assert all(not n.startswith('/') and '..' not in pathlib.PurePosixPath(n).parts for n in archive.namelist()), path
+                  modid = json.loads(archive.read('modinfo.json'))['modid'].lower()
+                  assert modid not in found, modid
+                  found.add(modid)
+          assert found == expected, (found, expected)
+          print('Three install archives verified; native SDK/gameplay checks are documented separately.')
+          PY

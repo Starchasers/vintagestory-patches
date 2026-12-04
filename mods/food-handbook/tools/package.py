@@ -4,7 +4,7 @@ import zipfile
 import hashlib
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-NAME = "KuboczochFoodHandbook-0.3.1"
+NAME = "KuboczochFoodHandbook-0.3.2"
 def archive(path, entries):
     with zipfile.ZipFile(path,"w",zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for name, source in sorted(entries):

@@ -1,0 +1,252 @@
+{
+  "baseline": "Pszczoly 1.12.1-pre / VS1.22.7",
+  "family_count": 47,
+  "status_counts": {
+    "repaired_qrs_reviewed_test_build": 1,
+    "repaired_native_or_exact_asset_tested": 22,
+    "remaining_blocker": 3,
+    "diagnostic_or_runtime_followup": 8,
+    "repaired_food_handbook_reviewed_test_build": 1,
+    "repaired_native_lifecycle_tested": 2,
+    "repaired_with_live_gameplay_smoke_remaining": 1,
+    "historical_not_current_startup": 9
+  },
+  "live_world_verified": false,
+  "families": [
+    {
+      "family": "delegated_quiet_rough_seas",
+      "status": "repaired_qrs_reviewed_test_build",
+      "disposition": "QRS 1.8.5 transactional owner-scoped source reload; 59 startup assertions plus older regression suites. Visual/gameplay smoke pending."
+    },
+    {
+      "family": "equus_shape_textures",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "VisualRepair: exact dapplegrey atlas identifier replaces absolute editor path."
+    },
+    {
+      "family": "missing_required_shapes",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: explicit cube-shaped ChiselTools tiles use real native cube; fork-superseded empty vanilla club disabled only after fork confirms own counterparts."
+    },
+    {
+      "family": "heraldry_capes_legacy_textures",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "VisualRepair: exact existing linen/wood assets replace obsolete paths; legacy all/linen aliases supplied in owner texture dictionaries."
+    },
+    {
+      "family": "saucealot_shape_texture_defaults",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "VisualRepair: per-collectible meat and flax breading textures supplied; shape defaults use actual assets."
+    },
+    {
+      "family": "coreofarts_compote_texture",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "VisualRepair: content removed from false *cloth itemKey selector (not deleted), so jampot does not masquerade as cloth."
+    },
+    {
+      "family": "alum_legacy_texture",
+      "status": "remaining_blocker",
+      "disposition": "Actual intended alum replacement asset not proven; missing game:item/resource/alum left unchanged, no invented mineral texture."
+    },
+    {
+      "family": "trough_texture_dimensions",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "32x32 shadow overlays are applied to 32x16 egg and peanut base textures; engine ignores the overlays."
+    },
+    {
+      "family": "delegated_food_handbook",
+      "status": "repaired_food_handbook_reviewed_test_build",
+      "disposition": "Food Handbook 0.3.2 supports independently reviewed exact ACA dev29/dev32 IL. Live handbook rendering pending."
+    },
+    {
+      "family": "cavesymphony_network_channel",
+      "status": "repaired_native_lifecycle_tested",
+      "disposition": "Exact-binary adapter removes duplicate client registration; 71 lifecycle assertions include handshake/callback and loader teardown tests. Full quake/rejoin smoke pending."
+    },
+    {
+      "family": "recipe_simpletea_ghostpipe",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: all three real ghostpipe color variants replace retired uncolored reference."
+    },
+    {
+      "family": "recipe_efmeals_compote_fruits",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: native pressed-fruit cider paths corrected."
+    },
+    {
+      "family": "recipe_efmeals_fennel",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: missing bake-state axis corrected, no recipe removal."
+    },
+    {
+      "family": "recipe_ef_optional_acorns",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: only orphan acorn syrup recipe disabled when acorns provider absent; present-provider regression preserved."
+    },
+    {
+      "family": "recipe_ef_pumpkin_grain",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: counterpart pumpkin item variants restored, texture from existing AoG/CoreOfArts crop."
+    },
+    {
+      "family": "recipe_saucealot_variants",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: named ACA wildcard expansion whitelist constrained to real native/EF fruit products, creates expected named result items."
+    },
+    {
+      "family": "smithing_missing_codes",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: deterministic owner/file/template ids include real named wildcard placeholders; native FillPlaceHolder copper/iron identities tested."
+    },
+    {
+      "family": "smithing_duplicate_codes",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: colliding buckle identities include authored output paths, preserving pattern/inputs/outputs."
+    },
+    {
+      "family": "recipe_fgc_veryaged",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "RecipesRepair: real side-part veryaged variant restored using real native veryaged plank texture."
+    },
+    {
+      "family": "bricklayers_drink_capacity",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: four fired cup/mug capacity branches explicitly set fractional drink portion to authored capacity."
+    },
+    {
+      "family": "overhaul_diagnostic_warning",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "First-person animation behavior is reported as loaded at Warning level; message is affirmative, not a failure."
+    },
+    {
+      "family": "fgc_handbook_markup",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "VisualRepair: crossed closing tags reordered with all text preserved."
+    },
+    {
+      "family": "tripod_duplicate_animation_codes",
+      "status": "repaired_with_live_gameplay_smoke_remaining",
+      "disposition": "Temporal Symphony authoritative animation replacement now absorbs its named roar/idle overrides once, independent of file ordering. Matching server/client native composition tested. Full native gameplay animation smoke remains required."
+    },
+    {
+      "family": "startup_report_metadata",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "Header/footer and captured count are reporting lines, not extra defects. Captured 331 reconciles 325 original warnings plus six original errors before report; startup replays add 331 lines."
+    },
+    {
+      "family": "commercially_dispose_exception",
+      "status": "repaired_native_lifecycle_tested",
+      "disposition": "Null mesh-cache cleanup repaired with exact-binary adapter; native mesh cleanup and provider-before-unpatch ordering verified. No CommonLib change."
+    },
+    {
+      "family": "native_patch_contracts",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: Equus bed removal receives same Cartwright inverted dependency guard already used by Equus Ferus; slot additions retained."
+    },
+    {
+      "family": "saucealot_nested_compat_targets",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: three pie patch targets address actual nested source assets after native compatibility alias remapping."
+    },
+    {
+      "family": "server_tick_stalls",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "Three original pre-report overload messages: ticks of 887ms, 2280ms and 1419ms. Three startup-replay copies do not represent additional stalls."
+    },
+    {
+      "family": "debug_missing_translation_keys",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "Client debug has 283 Lang key not found lines across collectables and UI namespaces."
+    },
+    {
+      "family": "debug_fork_modid_rewrite_flood",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: root dependency transformation replaces unsafe broad regex scan with object-property traversal; preserves inversion/case."
+    },
+    {
+      "family": "debug_player_asset_missing_clientside",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "Six client asset lookups fail for three spellings/paths of game player entity. This establishes lookup failure only, not global absence of the player definition."
+    },
+    {
+      "family": "debug_arl_method_discovery",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "19 server-side failed real-method probes for VintagestoryLib/API inventory, network packet and entity methods. These are Attribute Rendering Library diagnostics, not AutoRegistryLib."
+    },
+    {
+      "family": "debug_bear_pig_indexed_edits",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "ContractsRepair: semantic taskai/meleeattack/health paths and scalar-to-ByType schema migration; duplicate removals consolidated; fork values verified."
+    },
+    {
+      "family": "debug_optional_jsonpath_probes",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "Same semantic dependency traversal avoids invalid probes into optional/primitive dependency arrays; no logger changes."
+    },
+    {
+      "family": "debug_savegame_missing_collectibles",
+      "status": "remaining_blocker",
+      "disposition": "Existing save refers to removed historical collectibles. No save mutation or fake substitute items."
+    },
+    {
+      "family": "debug_late_tag_registration",
+      "status": "diagnostic_or_runtime_followup",
+      "disposition": "13 server debug lines reject late tag registration after registry lock, including tags bolt, crossbow-equipment, pistol and weapon/tool groups."
+    },
+    {
+      "family": "historical_engine_serverstop",
+      "status": "historical_not_current_startup",
+      "disposition": "March 9 v1.21.6 record has NullReferenceException in ServerMain.Stop, separate from current v1.22.7 session."
+    },
+    {
+      "family": "historical_immersivemining_animation",
+      "status": "historical_not_current_startup",
+      "disposition": "Five historical exceptions have ImmersiveMining animation-handler GetAnimationFromPacket in stack."
+    },
+    {
+      "family": "historical_quiet_rough_seas_delegated",
+      "status": "historical_not_current_startup",
+      "disposition": "Historical crash is not a new clean-startup defect. QRS lifecycle updates do not certify every historical call path."
+    },
+    {
+      "family": "historical_pickupbabyanimals_missingfield",
+      "status": "historical_not_current_startup",
+      "disposition": "Historical MissingFieldException: Field not found Vintagestory.API.Common.Entities.Entity.Pos. Exact field/binary API mismatch, not a decay-hours field."
+    },
+    {
+      "family": "historical_roughseas_burnout",
+      "status": "historical_not_current_startup",
+      "disposition": "Two historical Rough Seas records have NullReferenceException in EntityBehaviorBurnout.Chip."
+    },
+    {
+      "family": "historical_worldgen_watersheds",
+      "status": "historical_not_current_startup",
+      "disposition": "Three historical worldgen records raise InvalidOperationException: WatershedsConfigAccess was used before initialization or after disposal."
+    },
+    {
+      "family": "historical_worldgen_genelib_ferus",
+      "status": "historical_not_current_startup",
+      "disposition": "Historical worldgen KeyNotFoundException for ferus in Genelib.GenomeType.ChooseInitializer while spawning entities."
+    },
+    {
+      "family": "historical_worldgen_bitucoal",
+      "status": "historical_not_current_startup",
+      "disposition": "Historical NullReferenceException in BlockBituCoal.TryPlaceBlockForWorldGen during GenVegetation.DoBlockPatches, not the ore deposit DiscGenerator."
+    },
+    {
+      "family": "fgc_earthy_texture",
+      "status": "remaining_blocker",
+      "disposition": "Actual earthy-orange clay texture/provider not present; no unrelated clay/color substitution."
+    },
+    {
+      "family": "historical_roughseas_animation",
+      "status": "historical_not_current_startup",
+      "disposition": "Two historical Rough Seas attributed crashes enter AnimationManager.GetAnimationState via interaction callbacks. Keep separate from Burnout.Chip null dereferences."
+    },
+    {
+      "family": "barrel_recipe_unresolved_summary",
+      "status": "repaired_native_or_exact_asset_tested",
+      "disposition": "Resolved identity: fromgoldencombs:recipes/barrel/langstrothparts.json, langstrothside-veryaged output. Adjacent supplied log warning plus native RecipeLoader baseline 2 loaded/1 failed vs counterpart 3 loaded/0 failed confirm same restored variant; see followups/assets-save/REPORT.md and native-run.txt. Full new startup remains required for global totals."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "reviewed-test-build",
+  "baseline": "Pszczoly 1.12.1-pre",
+  "game": "1.22.7",
+  "files": [
+    {
+      "file": "KuboczochFoodHandbook-0.3.2.zip",
+      "sha256": "ddb53d039ea50bc4a09302560fe1f58e50ebe2aa160201dd1151645a036a04b7",
+      "bytes": 31654,
+      "modid": "kuboczochfoodhandbook",
+      "version": "0.3.2"
+    },
+    {
+      "file": "quietroughseas_1.8.5.zip",
+      "sha256": "4bee4ca00a53bb8ff80b4c6170371b196968c1728e71e4ed08984b556c7b058e",
+      "bytes": 25857,
+      "modid": "quietroughseas",
+      "version": "1.8.5"
+    },
+    {
+      "file": "pszczoly112compat_1.0.0.zip",
+      "sha256": "7c76883f7843b4fc88752adbaaf3ba946147f5831fe822513446a1e59c9f3711",
+      "bytes": 18285,
+      "modid": "pszczoly112compat",
+      "version": "1.0.0"
+    }
+  ],
+  "live_gameplay_verified": false
+}
