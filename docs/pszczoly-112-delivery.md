@@ -6,7 +6,7 @@
 
 Baseline: `Pszczoly 1.12.1-pre`, VS **1.22.7**, 152 mods; pack SHA-256 `c0c37d43796b32e7e50f40b270fb6c7da1fc748608ca890a9cd585bb972a1796`. Provider ZIPs match 1.12.0-pre; PML tessellation fix is intentionally removed. Updated user configs are retained unchanged. No existing game world was opened or modified while preparing these patches.
 
-Single integration PR: pending publication; query `gh pr view fix/pszczoly-1.12-compat --repo Starchasers/vintagestory-patches` if this line has not yet been updated.
+Single integration PR: https://github.com/Starchasers/vintagestory-patches/pull/12 (open for copied-world acceptance; not merged).
 
 The Quiet Rough Seas gitlink pins reviewed source commit `c228f9761cf87ecc86e5ee9246d95cf779aa8577` in `Starchasers/vintagestory-quietroughseas`. Only one integration PR is created: QRS implementation lives on a separately pushed source branch, not in an additional PR or vendored copy. Preserve the existing repository's attribution; no new license grant is asserted for inherited QRS code.
 
