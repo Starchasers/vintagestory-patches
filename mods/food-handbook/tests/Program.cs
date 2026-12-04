@@ -92,7 +92,9 @@ Check(NativeProcessPolicy.Classify("grid","game","recipes/grid/unrelated.json","
 Check(NativeProcessPolicy.Classify("grid","expandedfoods","recipes/grid/unrelated.json","expandedfoods:pasta-cut")==null,"unknown EF recipe name retained even for known output");
 Check(NativeProcessPolicy.Classify("barrel","game","recipes/barrel/hide.json","game:hide-small")==null,"nonfood hide, oil and wax not blanket classified");
 Check(NativeProcessPolicy.Classify("barrel","unrelatedmod","recipes/barrel/yogurtplain.json","expandedfoods:yogurt-plain")==null,"unknown provider cannot acquire food sections");
-Check(NativeProcessPolicy.SupportsAcaAssembly("8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B"),"exact trusted ACA semantic fingerprint accepted");
+Check(NativeProcessPolicy.SupportsAcaAssembly("DFEA2335E2F61616974293C7EE03D955366E318C959252F475597EF2B0B9F471"),"reviewed exact ACA dev32 composition accepted");
+Check(NativeProcessPolicy.SupportsAcaAssembly("8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B"),"reviewed ACA dev29 support preserved");
+Check(!NativeProcessPolicy.SupportsAcaAssembly("dfea2335e2f61616974293c7ee03d955366e318c959252f475597ef2b0b9f471") && !NativeProcessPolicy.SupportsAcaAssembly("DFEA2335E2F61616974293C7EE03D955366E318C959252F475597EF2B0B9F470"),"altered or noncanonical ACA hash fails closed");
 Check(!NativeProcessPolicy.SupportsAcaAssembly(null) && !NativeProcessPolicy.SupportsAcaAssembly(new string('0',64)),"unknown or missing ACA assembly rejected even with unchanged ABI");
 Check(NativeProcessPolicy.AcceptsNativeIL(NativeProcessPolicy.KnownNativeIL) && !NativeProcessPolicy.AcceptsNativeIL(new string('0',64)),"unknown-version native IL fails closed");
 Check(operations.RootElement.GetProperty("patch_operations").GetArrayLength()==330,"330 patch operations distinguished from recipe declarations");

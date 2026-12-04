@@ -1,0 +1,372 @@
+{
+  "assertions": "Missing legacy alum, compote, earthy clay, and ChiselTools shape checked against all archive filenames.",
+  "client_md5": "ecfa56411b0a2912ebba29839fa98a3f",
+  "client_url": "https://cdn.vintagestory.at/gamefiles/stable/vs_client_linux-x64_1.22.7.tar.gz",
+  "club_patch_replay": {
+    "final_allowedVariants": [],
+    "native_remaining": [
+      "club-flanged-ruined",
+      "club-morningstar-ruined",
+      "club-spiked-ruined",
+      "club-warhammer-ruined"
+    ],
+    "variantgroups_preserved": true
+  },
+  "pack_sha256": "c0c37d43796b32e7e50f40b270fb6c7da1fc748608ca890a9cd585bb972a1796",
+  "selected_assets": {
+    "butchering:textures/item/food/rawprimemeat.png": {
+      "bytes": 2178,
+      "sha256": "d964e38b51be8fbca349f802498e21b3c70deb08e16fd305bb204a10f6596a7a",
+      "source": "mods/butchering_1.14.3.zip!assets/butchering/textures/item/food/rawprimemeat.png"
+    },
+    "capes:itemtypes/cape.json": {
+      "bytes": 30897,
+      "sha256": "dd9b0ff8e782d39d713dea004b1bc465bf6faf37c9724b8d0d4bf7fbb2ca0c7f",
+      "source": "mods/HeraldryCapes-v2.0.0.zip!assets/capes/itemtypes/cape.json"
+    },
+    "capes:shapes/item/cape-normal.json": {
+      "bytes": 71121,
+      "sha256": "f4fe344241b1ede332bc56112bcb1e08961a558bc650a8d8fd107a772eeabd97",
+      "source": "mods/HeraldryCapes-v2.0.0.zip!assets/capes/shapes/item/cape-normal.json"
+    },
+    "chiseltools:blocktypes/tiles.json": {
+      "bytes": 500,
+      "sha256": "16c083766d191d6198666de00e403b82fcd77333109af6e388cad8d7e21dcf54",
+      "source": "mods/ChiselTools1.17.9.zip!assets/chiseltools/blocktypes/tiles.json"
+    },
+    "combatoverhaul:jsonpatches/ruined-weapons.json": {
+      "bytes": 298,
+      "sha256": "aba0592e88d054f21899b39414e87c79c32412a92189984127831e8c2204fd56",
+      "source": "mods/combatoverhaulfork_0.18.9.zip!assets/combatoverhaul/jsonpatches/ruined-weapons.json"
+    },
+    "combatoverhaul:patches/weapons/club.json": {
+      "bytes": 265,
+      "sha256": "dce78054e09f76157c66e45a1bc30b4f87e87952d0081c78bbfa94d4106d3d76",
+      "source": "mods/combatoverhaulfork_0.18.9.zip!assets/combatoverhaul/patches/weapons/club.json"
+    },
+    "coreofart:patches/claypot.json": {
+      "bytes": 1791,
+      "sha256": "4066f04b23be857318a003ec73dae30e1ed23fc5ab0fe6170e624f7abeabb784",
+      "source": "mods/CoreOfArts_1.2.2.zip!assets/coreofart/patches/claypot.json"
+    },
+    "equusdestrier:shapes/entity/destrier/horsejuvenile.json": {
+      "bytes": 260505,
+      "sha256": "7a1082fa0ba002b788bbf5dc1776fe338d3b95a03b2ee33972296291dd22ef58",
+      "source": "mods/equusdestrier_1.1.4.zip!assets/equusdestrier/shapes/entity/destrier/horsejuvenile.json"
+    },
+    "equusdestrier:textures/entity/destrier/destrier-dapplegrey.png": {
+      "bytes": 95525,
+      "sha256": "e2e3094426319f89182c2af188995f421066cc9ab990e15111e75e7990f592ce",
+      "source": "mods/equusdestrier_1.1.4.zip!assets/equusdestrier/textures/entity/destrier/destrier-dapplegrey.png"
+    },
+    "expandedfoods:textures/item/food/grain/breading/flax-raw.png": {
+      "bytes": 5731,
+      "sha256": "8c769700ef292fc3fcb2a2518ca305988a5896ac286b35bcef45d19fe688691d",
+      "source": "mods/ExpandedFoods_2.0.0-dev.18.zip!assets/expandedfoods/textures/item/food/grain/breading/flax-raw.png"
+    },
+    "fromgoldencombs:blocktypes/ceramicpot/hivetop-new.json": {
+      "bytes": 4939,
+      "sha256": "8859a9ef541fdaa4c85cc098ce2a1b2458e36c78545f2a8411fcbdabf02b357c",
+      "source": "mods/FromGoldenCombs-1.22-v2.1.0.zip!assets/fromgoldencombs/blocktypes/ceramicpot/hivetop-new.json"
+    },
+    "fromgoldencombs:lang/en.json": {
+      "bytes": 29926,
+      "sha256": "6d39a2198a945f78bdb52f4baff3adc903f5cd300f2006c4af19eafb9bc8d538",
+      "source": "mods/FromGoldenCombs-1.22-v2.1.0.zip!assets/fromgoldencombs/lang/en.json"
+    },
+    "game:itemtypes/combatoverhaul/club.json": {
+      "bytes": 4064,
+      "sha256": "57dc4cd1f3ecde3f0a85dcd1f2b178b6f7f3939805a1863862116bc50670ab38",
+      "source": "mods/combatoverhaulfork_0.18.9.zip!assets/game/itemtypes/combatoverhaul/club.json"
+    },
+    "game:itemtypes/tool/club.json": {
+      "bytes": 6173,
+      "sha256": "5c97a6158054233db85e36426d08d46ad63807ca525085c6dcd31c1180e46165",
+      "source": "club-affecting-patch-replay"
+    },
+    "game:patches/trough-large.json": {
+      "bytes": 11487,
+      "sha256": "fdb32edcf2948c616c866ace948a9f05483c7d47d4a0eb87644f4e3689e1cf5e",
+      "source": "mods/ExpandedFoods_2.0.0-dev.18.zip!assets/game/patches/trough-large.json"
+    },
+    "game:textures/block/cloth/linen/blue.png": {
+      "bytes": 1517,
+      "sha256": "fc5d82034cd807c98f6d154546b7bea85e63186c877a8143ab6686e5d1cf1124",
+      "source": "vintagestory/assets/survival/textures/block/cloth/linen/blue.png"
+    },
+    "game:textures/block/wood/bark/aged.png": {
+      "bytes": 2684,
+      "sha256": "a0b84571fc4a471ca5ee1e26bdd8745fef0afe1bd40baebbce72df461ebe452d",
+      "source": "vintagestory/assets/survival/textures/block/wood/bark/aged.png"
+    },
+    "game:textures/block/wood/debarked/oak.png": {
+      "bytes": 2662,
+      "sha256": "b976e749bbe910a19430783ad4c2a053cb1c013212cd0583f2c2661943fab598",
+      "source": "vintagestory/assets/survival/textures/block/wood/debarked/oak.png"
+    },
+    "game:textures/block/wood/planks/oak1.png": {
+      "bytes": 2668,
+      "sha256": "aca558f3e97af58553fa6c2b5126e7c40cb5b6061c2bea46225cbae062ff76eb",
+      "source": "vintagestory/assets/survival/textures/block/wood/planks/oak1.png"
+    },
+    "heraldry:blocktypes/heraldryworkbench.json": {
+      "bytes": 9101,
+      "sha256": "574bd47bd67c977dbea66ec6d6faf45439a5120e4a2165a356deba745181f60c",
+      "source": "mods/Heraldry-v2.0.0.zip!assets/heraldry/blocktypes/heraldryworkbench.json"
+    },
+    "heraldry:shapes/block/heraldryworkbench.json": {
+      "bytes": 59798,
+      "sha256": "34eae31bfaf1c3d6386949863c11896da3e716077fc1240fb9422180e508e284",
+      "source": "mods/Heraldry-v2.0.0.zip!assets/heraldry/shapes/block/heraldryworkbench.json"
+    },
+    "heraldrybanners:itemtypes/banner.json": {
+      "bytes": 32631,
+      "sha256": "f25f312e9e81794f23ab7027b6f7e1d6cc8a2f4fdafcbe9eae586cbf75f30f0d",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/itemtypes/banner.json"
+    },
+    "heraldrybanners:shapes/block/pole/banner-ground1x3.json": {
+      "bytes": 21112,
+      "sha256": "144357c0e3851008a028bfc7493d098592beb3768004fed2ec389d60eca06339",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/shapes/block/pole/banner-ground1x3.json"
+    },
+    "heraldrybanners:shapes/block/pole/banner-wall2.json": {
+      "bytes": 8594,
+      "sha256": "c404b11cc7925d09095c049fe88f9ab18569c3ed6cbed5beed6df4460c4f0e7e",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/shapes/block/pole/banner-wall2.json"
+    },
+    "heraldrybanners:shapes/block/pole/flag-ground1x4.json": {
+      "bytes": 24339,
+      "sha256": "09041cca684ac4ccf57c45bf3f351fff8b7b533efb12517f6c76e93803381073",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/shapes/block/pole/flag-ground1x4.json"
+    },
+    "heraldrybanners:shapes/item/banner-detailed.json": {
+      "bytes": 11943,
+      "sha256": "cdbe2cc02b0608f1cabebc0dcd66dfaba978fa21a0a3ce82fcae9582035fabf9",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/shapes/item/banner-detailed.json"
+    },
+    "heraldrybanners:shapes/item/banner-normal.json": {
+      "bytes": 1189,
+      "sha256": "06f4d463155bb397640ef28eee93ceff4af53a263d8172d2ef03f7e2b80e61c4",
+      "source": "mods/HeraldryBanners-v2.0.0.zip!assets/heraldrybanners/shapes/item/banner-normal.json"
+    },
+    "saucealot:itemtypes/food/saucedmeat.json": {
+      "bytes": 41881,
+      "sha256": "f4e9400c287465cd4dbf48be8dc72706f81a5cd34a782f2090619ad2bd98bc93",
+      "source": "mods/Saucealot_2.8.1.zip!assets/saucealot/itemtypes/food/saucedmeat.json"
+    },
+    "saucealot:shapes/item/food/meat/bushmeat-nugget.json": {
+      "bytes": 7390,
+      "sha256": "10fee55d1823ae4426e50776d02e86cac1efdb237bd2f4291b85e587f7991085",
+      "source": "mods/Saucealot_2.8.1.zip!assets/saucealot/shapes/item/food/meat/bushmeat-nugget.json"
+    },
+    "saucealot:shapes/item/food/meat/primemeat.json": {
+      "bytes": 8957,
+      "sha256": "da60c7b7ba393265111312da1ce23b62dd9c0f561489438d0700780177ae3685",
+      "source": "mods/Saucealot_2.8.1.zip!assets/saucealot/shapes/item/food/meat/primemeat.json"
+    },
+    "saucealot:shapes/item/food/meat/red.json": {
+      "bytes": 4451,
+      "sha256": "be0c16542c3432459d59f7c02571af29b50f84c126385c5a7fd33189e2109e5f",
+      "source": "mods/Saucealot_2.8.1.zip!assets/saucealot/shapes/item/food/meat/red.json"
+    },
+    "saucealot:textures/item/food/bbqmeat/raw.png": {
+      "bytes": 2485,
+      "sha256": "c0357c542e1ac6275390229f45c20661550c0175994b213ed0d827a6ec0ac12c",
+      "source": "mods/Saucealot_2.8.1.zip!assets/saucealot/textures/item/food/bbqmeat/raw.png"
+    },
+    "temporalsymphony:patches/shapes/thunderlord.json": {
+      "bytes": 125674,
+      "sha256": "1ecd7636abf6597027a6a7754fa3c7b65d0690fdf5b6048d257d66e8295da9e7",
+      "source": "mods/TemporalSymphony_2.3.2.zip!assets/temporalsymphony/patches/shapes/thunderlord.json"
+    },
+    "temporalsymphony:patches/thunderlord/animations.json": {
+      "bytes": 9222,
+      "sha256": "0b605afea9a7776e83d82d27d1e1e5be6483778222decd173625bbb828412782",
+      "source": "mods/TemporalSymphony_2.3.2.zip!assets/temporalsymphony/patches/thunderlord/animations.json"
+    }
+  },
+  "thunderlord_conflicts": {
+    "idle": {
+      "append_sha256": "1a37eff84b11831709fe32d1d10e00bf0599aeca10c5fcd0f2b849c9cb7b15f0",
+      "differing_fields": [
+        "keyframes"
+      ],
+      "identical": false,
+      "replacement_sha256": "62b849fcb73fa95c4696926e8cd81dbdb7eb41915fe80ef7daf743f9cd825067"
+    },
+    "roar": {
+      "append_sha256": "95a56ba8d293a686d103f1b37b93244f0a850f049feea01ed6994319c5aad081",
+      "differing_fields": [
+        "keyframes"
+      ],
+      "identical": false,
+      "replacement_sha256": "27cfc0b3bd13d5bce21deb63887a5569c8b4e7f16b7316b933b76930bfc3bf04"
+    }
+  },
+  "trough_dimensions": {
+    "game:textures/block/wood/trough/large/amaranth.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/aubergine.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/bellpepper.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/bottom-inside.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/cabbage.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/carrot.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/cassava.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/flax.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/fruitmash.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/grain-mixed.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/legs.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/olive.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/onion.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/outer-ring.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/parsnip.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/peanut.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/pumpkin.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/rice.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/rot.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/rye.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/shadow.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/singlehay.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/singlehay2.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/large/soybean.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/spelt.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/sunflower.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/tomato.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/turnip.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/vegetable-mixed.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/large/wood.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/small/amaranth.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/flax.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/grain-mixed.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/olive.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/small/peanut.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/rice.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/rot.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/rye.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/shadow.png": [
+      32,
+      32
+    ],
+    "game:textures/block/wood/trough/small/spelt.png": [
+      32,
+      16
+    ],
+    "game:textures/block/wood/trough/small/sunflower.png": [
+      32,
+      16
+    ]
+  }
+}

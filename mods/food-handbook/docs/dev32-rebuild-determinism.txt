@@ -1,0 +1,12 @@
+Production Release DLL rebuilt using -t:Rebuild against installed Vintage Story 1.22.7 and exact ACA dev32 references.
+Zero warnings, zero errors; before/after SHA-256 identical:
+4474c8782eecf8f80d090f6222fb3ed3615d2cdb6150ee27306d319666569573
+
+Independent normalized raw IL comparison (exclude RVA comments only):
+HandbookInfoExtensions.il: identical, including generated predicates
+DoughIngredient.il: identical
+ApiAdditions.il: identical
+GetHandbookIngredientForPatch.il: one changed operand, IL_00cf ldc.i4.s 48 -> 12
+
+Repeated final ZIP packaging is verified separately against byte-identical fixed inputs.
+Final ZIP hashes are in dist/SHA256SUMS (not embedded recursively inside source ZIP).

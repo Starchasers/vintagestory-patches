@@ -1,0 +1,7 @@
+/bin/
+/obj/
+/tests/bin/
+/tests/obj/
+**/__pycache__/
+# Private upstream binaries, decompilations, save mappings and research caches.
+/followups/

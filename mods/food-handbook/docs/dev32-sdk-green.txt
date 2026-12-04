@@ -1,0 +1,7 @@
+PASS single helper replacement preserves unrelated ACA instructions and pie cap
+PASS exact reviewed Postfix component/ref-result argument ABI
+PASS branch labels and exception boundaries stay on first inserted instruction
+PASS only helper call redirected to transactional composition
+PASS unknown helper call count fails closed: 0
+PASS unknown helper call count fails closed: 2
+SDK-backed transpiler tests only; no live Harmony detour, renderer or recipe registry executed.

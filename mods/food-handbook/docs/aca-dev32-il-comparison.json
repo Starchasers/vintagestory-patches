@@ -1,0 +1,8 @@
+{
+  "comparison": "Exact dev29/dev32 IL, excluding only // Method begins at RVA comments",
+  "dev29_sha256": "8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B",
+  "dev32_sha256": "DFEA2335E2F61616974293C7EE03D955366E318C959252F475597EF2B0B9F471",
+  "identical_types": ["ACulinaryArtillery.Util.HandbookInfoExtensions (including generated lambdas)", "ACulinaryArtillery.DoughIngredient", "Vintagestory.GameContent.ApiAdditions"],
+  "postfix_only_difference": {"instruction": "IL_00cf: ldc.i4.s", "dev29_operand": 48, "dev32_operand": 12, "meaning": "existing pie preview cap before helper invocation"},
+  "runtime_verified": false
+}

@@ -1,8 +1,8 @@
-# Kuboczoch Food Handbook 0.3.1
+# Kuboczoch Food Handbook 0.3.2
 
 **Author: Kuboczoch. Client-only; source-policy implementation, runtime acceptance outstanding.**
 
-For the inspected Vintage Story 1.22.7 / A Culinary Artillery 2.0.0-dev.29 / Expanded Foods 2.0.0-dev.17 bundle. No server/gameplay/recipe/global catalogue changes, upstream execution or upstream redistribution.
+For Vintage Story 1.22.7, with exact reviewed A Culinary Artillery 2.0.0-dev.29 and dev.32 assemblies. The current 5yy7f pack contains dev.32. No server/gameplay/recipe/global catalogue changes or upstream redistribution. Historical coverage ledgers below describe the original dev.29 / Expanded Foods dev.17 bundle; they have not been recertified as current-pack recipe inventories.
 
 ## Item-page sections
 
@@ -25,6 +25,13 @@ Two narrowly gated Harmony patches: ACA's helper composition seam and native gri
 - 330 EF patch operations explicitly distinguished from recipes. The adapter reads the effective existing registries, not the patches as if they were recipes.
 
 No automatic provider expansion. No real client was available: active config/patch effects, wildcard expansion, client synchronization of recipe names, runtime GUI identities, Harmony startup/detours, layout, clicks/cache/unload remain unverified. Synthetic policy projections are not live recipe tests. See [blockers](docs/REFINEMENT-BLOCKERS.md), [seam evidence](docs/NATIVE-SEAMS.md), [verification](docs/VERIFICATION.md).
+
+## 0.3.2 ACA dev32 compatibility
+
+- Reviewed exact dev29/dev32 helper IL, generated predicates and composition ABI before extending the fail-closed assembly gate. The only reviewed composition change is ACA's pie preview cap from 48 to 12, before our helper call; our replacement leaves that code untouched. See [IL review](docs/ACA-DEV32-IL-REVIEW.md).
+- Preserve dev29 support and the dev29 dependency minimum; no blanket version acceptance. Unknown or altered assemblies still disable this addon before patching.
+- Added regression RED/GREEN evidence and real SDK-backed transpiler argument, label, exception-boundary and fail-closed tests, separately from the existing 84 API geometry cases. Neither suite is a live Harmony/client smoke test.
+- See [release verification and exact commands](docs/DEV32-VERIFICATION.md).
 
 ## 0.3.1 changelog and heading links
 
@@ -52,7 +59,9 @@ The packaged audit is copied from the original saved audit with only argument-dr
 ## Build
 
 ```
-DOTNET=/path/to/dotnet python tools/build.py
+DOTNET=/path/to/dotnet GAME_PATH=/path/to/vs \
+ACA_PATH=/path/to/dev32/ACulinaryArtillery.dll \
+ACA_LEGACY_PATH=/path/to/dev29/ACulinaryArtillery.dll python tools/build.py
 ```
 
-Uses exact existing references, builds/tests original code, metadata-checks upstream, exercises trusted game API layout/input without starting the game or ACA, and checks archive contents. See `docs/LAYOUT-0.3.1.md` for the reproduced geometry bug and remaining client acceptance. Outputs `dist/KuboczochFoodHandbook-0.3.1.zip` and `dist/KuboczochFoodHandbook-0.3.1-source.zip`. Nothing was deployed or published. For eventual client installation, remove the previous addon version; no server install.
+Uses exact existing references, builds/tests original code, metadata-checks upstream, exercises trusted game API layout/input without starting the game or ACA, and checks archive contents. See `docs/LAYOUT-0.3.1.md` for the reproduced geometry bug and remaining client acceptance. Outputs `dist/KuboczochFoodHandbook-0.3.2.zip` and `dist/KuboczochFoodHandbook-0.3.2-source.zip`. Nothing was deployed or published. For eventual client installation, remove the previous addon version; no server install.

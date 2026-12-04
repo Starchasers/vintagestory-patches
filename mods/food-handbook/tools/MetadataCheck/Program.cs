@@ -16,7 +16,8 @@ using(apiPe) {
  var value=api.GetBlobReader(api.GetConstant(field.GetDefaultValue()).Value).ReadUTF16(api.GetBlobBytes(api.GetConstant(field.GetDefaultValue()).Value).Length);
  Require(value=="1.22.7","trusted game reference OverallVersion = 1.22.7");
 }
-Require(Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(args[1])))=="8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B","exact trusted ACA assembly semantics including helper lambdas");
+var acaHash=Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(args[1])));
+Require(acaHash is "8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B" or "DFEA2335E2F61616974293C7EE03D955366E318C959252F475597EF2B0B9F471","reviewed dev29/dev32 ACA assembly semantics including helper lambdas");
 var aca=Open(args[1],out var acaPe);
 using(acaPe) {
  var type=aca.TypeDefinitions.Select(aca.GetTypeDefinition).Single(t=>aca.GetString(t.Name)=="HandbookInfoExtensions" && aca.GetString(t.Namespace)=="ACulinaryArtillery.Util");
@@ -97,7 +98,7 @@ using(var nativePe=new PEReader(File.OpenRead(Path.Combine(Path.GetDirectoryName
 var own=Open(args[2],out var ownPe);
 using(ownPe) {
  var types=own.TypeDefinitions.Select(own.GetTypeDefinition).ToArray();
- Require(own.GetAssemblyDefinition().Version==new Version(0,3,1,0),"production assembly version 0.3.1.0");
+ Require(own.GetAssemblyDefinition().Version==new Version(0,3,2,0),"production assembly version 0.3.2.0");
  Require(types.Any(t=>own.GetString(t.Name)=="SectionCompositionPatch"),"production contains independent section composition hook");
  Require(types.Any(t=>own.GetString(t.Name)=="FoodHandbookModSystem" && own.GetString(t.Namespace)=="Kuboczoch.FoodHandbook"),"addon contains ModSystem");
  Require(types.All(t=>own.GetString(t.Namespace).StartsWith("Kuboczoch.FoodHandbook") || own.GetString(t.Namespace)==""),"no bundled upstream namespaces");

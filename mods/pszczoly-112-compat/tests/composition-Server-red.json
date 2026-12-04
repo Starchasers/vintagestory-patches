@@ -1,0 +1,36 @@
+{
+  "baseline": true,
+  "side": "Server",
+  "native_asset_count": 18933,
+  "errors": [
+    "Error: Patch 3 (target: game:blocktypes/wood/bed.json) in equusdestrier:patches/wearables.json failed because supplied path /attributesByType/bed-hay-*/attachableToEntity/attachedShape is invalid: The json path /attributesByType/bed-hay-*/attachableToEntity/attachedShape was not found. Could traverse until /attributesByType/bed-hay-*/attachableToEntity, but then 'attachedShape' does not exist. Full json at this path: {\n  \"categoryCode\": \"bedroll\",\n  \"attachedShapeBySlotCode\": {\n    \"cart*\": {\n      \"base\": \"cartwrightscaravan:item/vanilla/cartbedroll\"\n    },\n    \"*carriage*\": {\n      \"base\": \"cartwrightscaravan:item/vanilla/cartbedroll\"\n    },\n    \"l*werback\": {\n      \"base\": \"block/hay/strawbed-inventory\"\n    }\n  }\n}",
+    "Error: Patch 9 in saucealot:compatibility/expandedfoods/patches/pietoppings.json: File saucealot:itemtypes/liquid/chilioil.json not found",
+    "Error: Patch 10 in saucealot:compatibility/expandedfoods/patches/pietoppings.json: File saucealot:itemtypes/liquid/mayo.json not found",
+    "Error: Patch 11 in saucealot:compatibility/expandedfoods/patches/pietoppings.json: File saucealot:itemtypes/liquid/tartar.json not found"
+  ],
+  "failed_jsonpatch_count": 20191,
+  "failed_jsonpatch_messages": [
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/fallingblocks.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/globaldepositspawnrate.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/globmodifiers.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/homosapiens.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/keepinventory.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/playerhealthpoints.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/playertemporalstability.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/surfacecopper.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/surfacetin.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'game:patches/unbucket.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/cheese.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/chickens.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/clay-oven.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/cleaver.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/ancienttools/boiledbark.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/bdtree/bottlerack.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/bdtree/meathooks.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/bdtree/plank.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/bdtree/trader-kitchenware.json'",
+    "VerboseDebug: [JSON Patches lib] [JsonPatchLibSystem] Failed to apply patch for '-/dependsOn/modid=combatoverhaul/modid' in 'aculinaryartillery:patches/compatibility/carryon/bottlerack.json'"
+  ],
+  "message_count": 43903,
+  "assertion_failures": 3
+}

@@ -4,7 +4,9 @@ namespace Kuboczoch.FoodHandbook;
 internal static class NativeProcessPolicy {
  // Exact reviewed assembly locks ACA helper predicates, generated lambdas and hook ABI together.
  internal const string KnownAcaAssembly="8F6CB3C873F39CC2E3B898AA538015370608547B6F4D34A0FBDAE51EC255406B";
- internal static bool SupportsAcaAssembly(string? hash)=>hash==KnownAcaAssembly;
+ // dev32 review: identical helper/lambdas; only Postfix pie cap changes 48 -> 12.
+ internal const string KnownAcaDev32Assembly="DFEA2335E2F61616974293C7EE03D955366E318C959252F475597EF2B0B9F471";
+ internal static bool SupportsAcaAssembly(string? hash)=>hash==KnownAcaAssembly || hash==KnownAcaDev32Assembly;
  internal const string KnownNativeIL="E2ADD5DAADB951752CBFE9280897F4435734707CF612BEE8CFCD7BA053A46207";
  internal static bool AcceptsNativeIL(string hash)=>hash==KnownNativeIL;
  internal static string? Classify(string family,string? domain,string? name,string? output) {

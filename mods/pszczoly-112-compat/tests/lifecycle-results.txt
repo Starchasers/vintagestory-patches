@@ -1,0 +1,74 @@
+PASS unpatched exact CaveSymphony registers same client channel twice
+PASS baseline keeps LevelFinalize callback
+PASS wrong/dynamic provider rejected without patching
+PASS wrong provider refusal emits explicit diagnostic
+PASS wrong exact hash rejected
+PASS hash refusal records actual and expected hashes
+PASS foreign assembly identity rejected
+PASS missing providers remain untouched
+PASS optional providers absent emit no warning or error
+PASS ambiguous same-name providers rejected
+PASS unrelated Harmony patch runs before lifecycle install
+PASS unpatched exact Commercially.Dispose reproduces NRE with missing mesh cache
+PASS production installer accepts two exact pack providers
+PASS dedicated pack owner installs CaveSymphony patch
+PASS dedicated pack owner installs Commercially patch
+PASS foreign method behavior unaffected after lifecycle install
+PASS another lifecycle instance cannot duplicate owner patches
+PASS disposing shared lease preserves active instance patches
+PASS patched exact CaveSymphony network-first startup registers once
+PASS patch preserves LevelFinalize callback
+PASS patched exact CaveSymphony client-first startup registers once
+PASS patched channel preserves QuakeChannel packet-to-event callback
+PASS candidate refuses unsupported IL
+PASS native engine RegisterChannel does not deduplicate names
+PASS native handshake connects repaired single registration without warning path
+PASS patched missing cache exits safely
+PASS patched existing cache clears ownership including aliases/null entries
+PASS patched existing mesh actually executes native Dispose
+PASS patched repeated disposal safe
+PASS patched uninitialized/server-side disposal safe
+PASS foreign Commercially prefix still runs alongside owned prefix
+PASS transpiler rejects foreign method even if invoked directly
+PASS duplicate install rejected before installing extra patches
+PASS cleanup removes owned CaveSymphony patch
+PASS cleanup removes owned Commercially patch
+PASS cleanup retains foreign patch on same target
+PASS cleanup retains unrelated foreign method patch
+PASS unpatch restores exact provider original registration behavior
+PASS disposed lifecycle owner cannot reinstall
+PASS native Normal phase retains installer and late cleanup on Server
+PASS dedicated StartPre installs only applicable provider patch, despite globally loaded Cave assembly
+PASS native Normal phase retains installer and late cleanup on Client
+PASS actual ModSystem StartPre installs both exact providers for client
+PASS native forward disposal retains Commercially repair through provider (Client)
+PASS native provider disposal runs repaired real mesh cleanup before late owner release
+PASS first side teardown preserves other loader's provider lease
+PASS Cave owner lifetime follows its client loader only
+PASS native forward disposal retains Commercially repair through provider (Server)
+PASS last native late cleanup removes both owners (clientFirst=True)
+PASS native integration startup/disposal emits no errors or warnings
+PASS native Normal phase retains installer and late cleanup on Server
+PASS optional absent providers and repeated native disposal remain silent and unpatched
+PASS native Normal phase retains installer and late cleanup on Server
+PASS dedicated StartPre installs only applicable provider patch, despite globally loaded Cave assembly
+PASS native Normal phase retains installer and late cleanup on Client
+PASS actual ModSystem StartPre installs both exact providers for client
+PASS native forward disposal retains Commercially repair through provider (Server)
+PASS first side teardown preserves other loader's provider lease
+PASS Cave owner lifetime follows its client loader only
+PASS native forward disposal retains Commercially repair through provider (Client)
+PASS native provider disposal runs repaired real mesh cleanup before late owner release
+PASS last native late cleanup removes both owners (clientFirst=False)
+PASS native integration startup/disposal emits no errors or warnings
+PASS native Normal phase retains installer and late cleanup on Server
+PASS optional absent providers and repeated native disposal remain silent and unpatched
+PASS shipping StartPre reports changed provider loudly at Error level, never suppression
+PASS distinct source assembly instances expose independent target identities
+[pszczoly112compat.lifecycle] Installed pszczoly112compat.lifecycle on Commercially.Common.ModSystems.CommerciallyModSystem.Dispose, SHA256 eec6395c349976923a80a88f56bf49e0fff1e8238f65f7b37fbe9b0ffc44f64e
+[pszczoly112compat.lifecycle] Installed pszczoly112compat.lifecycle on Commercially.Common.ModSystems.CommerciallyModSystem.Dispose, SHA256 eec6395c349976923a80a88f56bf49e0fff1e8238f65f7b37fbe9b0ffc44f64e
+PASS independent source assemblies install separately; shared source acquires one owner lease
+PASS disposing first owner retains shared source and independent source patches
+PASS final shared-source release unpatches only its exact source target
+PASS independent source last release unpatches idempotently
+RESULT 71 assertions passed; headless exact-provider execution, no live world/graphics

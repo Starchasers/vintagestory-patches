@@ -1,0 +1,10 @@
+{
+  "baseline": false,
+  "side": "Server",
+  "native_asset_count": 18933,
+  "errors": [],
+  "failed_jsonpatch_count": 0,
+  "failed_jsonpatch_messages": [],
+  "message_count": 3514,
+  "assertion_failures": 0
+}
